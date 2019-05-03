@@ -5,5 +5,5 @@
 2. `git co gh-pages`
 3. `cp dist/owl.js ./`
 4. `rm -rf playground/`
-5. `cp -r dist/playground ./`
+5. `mv dist/playground ./`
 6. commit changes, and push
