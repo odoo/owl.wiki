@@ -1,7 +1,21 @@
+# Releasing Owl
+
+## Updating Owl 
+
 1. create release commit in master:
    - upgrade version in package.json  
    - upgrade links in readme.md
 2. push on master
 3. npm run build, npm run minify
-4. create release on github. add notes, add files owl-x.js and owl-x.min.js
-5. [update github page](https://github.com/odoo/owl/wiki/Update-Github-Page)
+4. create release on github. add notes, add files owl.js and owl.min.js
+5. [update github page](#Updating-Owl-Github-Page)
+
+## Updating Owl github page
+
+0. build owl (if not done)
+1. `cp -r extras/playground/ dist/playground`
+2. `git co gh-pages`
+3. `cp dist/owl.js ./`
+4. `rm -rf playground/`
+5. `mv dist/playground ./`
+6. commit changes, and push
