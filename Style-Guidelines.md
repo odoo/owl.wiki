@@ -4,10 +4,8 @@ You will find here a list of coding guidelines, useful to unify the look of your
 Owl code. This is only a suggestion, but this is what we will try to follow for
 Odoo code.
 
-### Add lifefycle methods on top, then public, private, handlers
+### Add lifefycle methods on top
 
-All methods should be ordered as follow: lifecycle (in the usual order), public,
-private, handlers
 
 ```js
 class MyComponent extends owl.Component {
@@ -16,24 +14,13 @@ class MyComponent extends owl.Component {
   mounted() {
   }
 
-  // Public
+  // Rest
 
   doSomething() {
   }
 
-  // Private
-  
-  _somePrivateFunction() {}
-
-  // handlers
-
-  _onSomething() {}
 }
 ```
-
-### Prefix handlers with `_on`  ???
-
-For example, `_onSomething`. This is useful to understand quickly what is going on. 
 
 ### Use a convention to have unique component name
 
