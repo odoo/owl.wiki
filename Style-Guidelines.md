@@ -31,6 +31,10 @@ class MyComponent extends owl.Component {
 }
 ```
 
+### Prefix handlers with `_on`  ???
+
+For example, `_onSomething`. This is useful to understand quickly what is going on. 
+
 ### Use a convention to have unique component name
 
 This is useful because templates can be inferred from the component name,
