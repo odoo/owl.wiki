@@ -4,6 +4,32 @@ You will find here a list of coding guidelines, useful to unify the look of your
 Owl code. This is only a suggestion, but this is what we will try to follow for
 Odoo code.
 
+### Add lifefycle methods on top, then public, private, handlers
+
+All methods should be ordered as follow: lifecycle (in the usual order), public,
+private, handlers
+
+```js
+class MyComponent extends owl.Component {
+  constructor(parent, props) {}
+  ...
+  mounted() {
+  }
+
+  // Public
+
+  doSomething() {
+  }
+
+  // Private
+  
+}
+```
+
+### Use a convention to have unique component name
+
+
+
 ### Use directly `props` in your template
 
 It is ok to read directly from `props` in a template.  It helps to understand
@@ -30,3 +56,4 @@ class MyComponent extends owl.Component {
 ```xml
 <div><t t-esc="derivedInfo"/></div>
 ```
+
