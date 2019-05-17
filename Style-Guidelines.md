@@ -23,12 +23,19 @@ class MyComponent extends owl.Component {
 
   // Private
   
+  _somePrivateFunction() {}
+
+  // handlers
+
+  _onSomething() {}
 }
 ```
 
 ### Use a convention to have unique component name
 
-
+This is useful because templates can be inferred from the component name,
+but only if it is unique. In Odoo, we will prefix component names with
+the name of the odoo addon.  For example, `POSWidget`, or `WebActionManager`.
 
 ### Use directly `props` in your template
 
