@@ -12,3 +12,21 @@ where a value come from:
 ```xml
 <div><t t-if="props.someFlag">Hello</t></div>
 ```
+
+### Create getters for complicated values
+
+It may happen that you need to process some derived value, from the `props` and
+possibly other part of your component.  A nice way to do that is to use a getter:
+
+```js
+class MyComponent extends owl.Component {
+  get derivedInfo() {
+    // some complicated calculation involving props
+    return someResult;
+  }
+}
+```
+
+```xml
+<div><t t-esc="derivedInfo"/></div>
+```
