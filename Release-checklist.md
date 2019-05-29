@@ -11,6 +11,7 @@
 5. push on master
 6. publish github draft release (this creates git tag)
 7. [update github page](#Updating-Owl-Github-Page)
+8. add new code to benchmarks
 
 ## Updating Owl github page
 
