@@ -2,13 +2,15 @@
 
 ## Updating Owl 
 
-1. create release commit in master:
-   - upgrade version in package.json  
-   - upgrade links in readme.md
-2. push on master
-3. npm run build, npm run minify
-4. create release on github. add notes, add files owl.js and owl.min.js
-5. [update github page](#Updating-Owl-Github-Page)
+1. run `npm run test` to make sure everything is ok!
+2. create release commit in master:
+   - upgrade version in `package.json`  
+   - upgrade links in `readme.md`
+3. `npm run build`, `npm run minify`
+4. create draft release on github. add notes, add files `owl.js` and `owl.min.js`
+5. push on master
+6. publish github draft release (this creates git tag)
+7. [update github page](#Updating-Owl-Github-Page)
 
 ## Updating Owl github page
 
