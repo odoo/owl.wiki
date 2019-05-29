@@ -12,6 +12,10 @@
 6. publish github draft release (this creates git tag)
 7. [update github page](#Updating-Owl-Github-Page)
 8. add new code to benchmarks
+   - duplicate last `owl-x.y.z`
+   - `cp dist/owl.js extras/benchmarks/owl-0.12.0/`
+   - edit new `extras/benchmarks/owl-.../index.html` to update reference to version in title
+   - exit `extras/index.html` to add reference to new benchmarks 
 
 ## Updating Owl github page
 
