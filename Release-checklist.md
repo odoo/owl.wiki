@@ -26,4 +26,4 @@
 3. `cp dist/owl.js ./`
 4. `rm -rf playground/`
 5. `mv dist/playground ./`
-6. commit changes, and push
+6. commit changes (message: `[IMP] owl: update to vX.Y.Z`), and push
