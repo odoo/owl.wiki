@@ -14,14 +14,14 @@
 7. [update github page](#Updating-Owl-Github-Page)
 8. add new code to benchmarks
    - duplicate last `owl-x.y.z`
-   - `cp dist/owl.js extras/benchmarks/owl-0.12.0/`
-   - edit new `extras/benchmarks/owl-.../index.html` to update reference to version in title
-   - exit `extras/index.html` to add reference to new benchmarks 
+   - `cp dist/owl.js tools/benchmarks/owl-0.12.0/`
+   - edit new `tools/benchmarks/owl-.../index.html` to update reference to version in title
+   - exit `tools/index.html` to add reference to new benchmarks 
 
 ## Updating Owl github page
 
 0. build owl (if not done)
-1. `cp -r extras/playground/ dist/playground`
+1. `cp -r tools/playground/ dist/playground`
 2. `git co gh-pages`
 3. `cp dist/owl.js ./`
 4. `rm -rf playground/`
