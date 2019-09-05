@@ -3,7 +3,7 @@
 ## Updating Owl 
 
 1. run `npm run test` to make sure everything is ok!
-2. create release commit in master:
+2. create release commit in master (local branch. do not push it yet):
    - upgrade version in `package.json`  
    - upgrade links in `readme.md`
    - commit message: `[REL] bump to vX.Y.Z`
