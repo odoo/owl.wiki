@@ -6,6 +6,7 @@
 2. create release commit in master (local branch. do not push it yet):
    - upgrade version in `package.json`  
    - upgrade links in `readme.md`
+   - upgrade link in `roadmap.md`
    - commit message: `[REL] bump to vX.Y.Z`
 3. `npm run build`, `npm run minify`
 4. create draft release on github. add notes, add files `owl.js` and `owl.min.js`
