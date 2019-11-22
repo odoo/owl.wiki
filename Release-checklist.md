@@ -7,7 +7,7 @@
    - upgrade version in `package.json`  
    - upgrade links in `readme.md`
    - upgrade link in `roadmap.md`
-   - commit message: `[REL] bump to vX.Y.Z`
+   - commit message: `[REL] vX.Y.Z`
 3. `npm run build`, `npm run minify`
 4. create draft release on github. add notes, add files `owl.js` and `owl.min.js`
 5. push on master
