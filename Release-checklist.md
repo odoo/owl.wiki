@@ -18,7 +18,7 @@
    - `cp dist/owl.js tools/benchmarks/owl-0.12.0/`
    - edit new `tools/benchmarks/owl-.../index.html` to update reference to version in title
    - exit `tools/index.html` to add reference to new benchmarks 
-9. `npm run publish`
+9. `npm run buildcommonjs`, then `npm run publish`
 
 ## Updating Owl github page
 
