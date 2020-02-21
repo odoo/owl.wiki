@@ -1,6 +1,7 @@
 # Releasing Owl
 
-## Updating Owl 
+
+## Updating Owl (complete flow)
 
 1. run `npm run test` to make sure everything is ok!
 2. create release commit in master (local branch. do not push it yet):
@@ -30,3 +31,8 @@
 5. `mv dist/playground ./`
 6. commit changes (message: `[IMP] owl: update to vX.Y.Z`)
 7. `git push`
+
+## Owl new release with script
+
+0. (if not done): generate a github token, save it in `.env.local`
+1. `npm run release`
